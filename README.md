@@ -1,16 +1,34 @@
-## Hi there 👋
+![Phil's purple and gold iilluminatorr banner](assets/illuminator-banner.svg)
 
-<!--
-**iilluminatorr/iilluminatorr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Phil 👋
 
-Here are some ideas to get you started:
+I'm learning modern C++ and working toward building a small neural network from scratch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🟣 Current focus
+
+- **C++** — fundamentals, vectors, classes and the standard library
+- **Math** — vectors, matrices, derivatives and gradient descent
+- **Project** — a small neural network that learns XOR
+
+## 🟡 Four-week learning roadmap
+
+| Week | Focus |
+| --- | --- |
+| 1 | Variables, loops, conditions and functions |
+| 2 | Vectors, references and classes |
+| 3 | Neurons, activation functions and gradients |
+| 4 | Forward propagation, backpropagation and XOR |
+
+## ✨ Learning resources
+
+- [LearnCpp](https://www.learncpp.com/) — my main C++ course
+- [cppreference](https://en.cppreference.com/) — C++ reference
+- [3Blue1Brown](https://www.3blue1brown.com/topics/neural-networks) — neural network intuition
+
+## 🚀 Projects
+
+I'm starting my learning journey. I'll add projects here as I build them.
+
+---
+
+*Inspired by the Illuminator.*
